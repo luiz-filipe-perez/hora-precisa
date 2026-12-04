@@ -1,0 +1,4 @@
+# Robôs de busca e assistentes de IA são bem-vindos.
+User-agent: *
+Allow: /
+Sitemap: https://luiz-filipe-perez.github.io/hora-precisa/sitemap.xml

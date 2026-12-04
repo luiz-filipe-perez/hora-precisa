@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gerador de orçamento e recibo grátis em PDF para MEI e freelancer</title><meta name="description" content="Monte orçamento e recibo com valor por extenso, em folha A4, e salve em PDF pelo navegador. Grátis, sem cadastro e sem enviar seus dados.">
+<link rel="canonical" href="https://luiz-filipe-perez.github.io/hora-precisa/gerador-de-orcamento-e-recibo/">
+<meta property="og:title" content="Gerador de orçamento e recibo grátis em PDF para MEI e freelancer"><meta property="og:description" content="Monte orçamento e recibo com valor por extenso, em folha A4, e salve em PDF pelo navegador. Grátis, sem cadastro e sem enviar seus dados."><meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Hora Precisa"><meta property="og:url" content="https://luiz-filipe-perez.github.io/hora-precisa/gerador-de-orcamento-e-recibo/">
+<meta property="og:image" content="https://luiz-filipe-perez.github.io/hora-precisa/assets/og.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Hora Precisa: Contas claras para quem trabalha por conta própria"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FBF7EF"><link rel="icon" href="/hora-precisa/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/hora-precisa/assets/fontes/bricolage.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/hora-precisa/assets/fontes/dmsans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/hora-precisa/assets/style.css"><script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Gerador de orçamento e recibo","url":"https://luiz-filipe-perez.github.io/hora-precisa/gerador-de-orcamento-e-recibo/","description":"Monte orçamento e recibo com valor por extenso, em folha A4, e salve em PDF pelo navegador. Grátis, sem cadastro e sem enviar seus dados.","applicationCategory":"FinanceApplication","operatingSystem":"Qualquer","inLanguage":"pt-BR","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"dateModified":"2026-11-25"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Meus dados são enviados para algum servidor?","acceptedAnswer":{"@type":"Answer","text":"Não. A folha é montada no seu navegador e o rascunho fica guardado nele (localStorage). Em computador compartilhado, use \"Limpar rascunho\" ao terminar."}},{"@type":"Question","name":"Preciso criar conta?","acceptedAnswer":{"@type":"Answer","text":"Não. O gerador é grátis e sem cadastro; a folha leva uma linha discreta \"Feito com Hora Precisa\"."}},{"@type":"Question","name":"Recibo vale como nota fiscal?","acceptedAnswer":{"@type":"Answer","text":"Não. Confirme com seu contador ou com a prefeitura quando a nota fiscal é obrigatória."}},{"@type":"Question","name":"Posso continuar depois?","acceptedAnswer":{"@type":"Answer","text":"Sim, o último rascunho volta quando você abre a página no mesmo navegador."}}],"dateModified":"2026-11-25"}</script>
+</head><body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo"><div class="wrap"><a class="marca" href="/hora-precisa/"><img src="/hora-precisa/assets/logo.svg" alt="" width="32" height="32"><span>hora<b>precisa</b></span></a>
+<a class="pilula-pro" href="/hora-precisa/pro/">Pro <small>em breve</small></a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="nav-principal">Menu</button>
+<nav id="nav-principal" aria-label="Principal"><ul><li><a href="/hora-precisa/preco-da-hora-freelancer/">Preço da hora</a></li><li><a href="/hora-precisa/mei-das-e-limite/">MEI</a></li><li><a href="/hora-precisa/clt-ou-pj/">CLT x PJ</a></li><li><a href="/hora-precisa/salario-liquido/">Salário líquido</a></li><li><a href="/hora-precisa/calculadora-de-ferias/">Férias</a></li><li><a href="/hora-precisa/decimo-terceiro/">13º</a></li><li><a href="/hora-precisa/gerador-de-orcamento-e-recibo/" aria-current="page" class="nav-gerador">Orçamento e recibo</a></li></ul></nav></div></header>
+<main id="conteudo"><div class="wrap">
+<h1>Gerador de orçamento e recibo</h1>
+<p class="lead">Preencha, confira a folha e salve em PDF. Seus dados não saem deste navegador.</p>
+<div class="gerador">
+<form class="painel" id="form" aria-label="Dados do documento">
+<p class="ok trazido" id="trazido" role="status"></p>
+<fieldset class="tipo"><legend>Documento</legend><label><input type="radio" name="tipo" value="orcamento" checked> Orçamento</label><label><input type="radio" name="tipo" value="recibo"> Recibo</label></fieldset>
+<div class="linha-campos"><div class="campo"><label for="numero">Número (opcional)</label><input id="numero" type="text" autocomplete="off"></div><div class="campo"><label for="data">Data</label><input id="data" type="date" autocomplete="off"></div></div>
+<details class="premissas bloco" id="b-meus" open><summary>Seus dados <small>preencha uma vez</small></summary>
+<div class="campo"><label for="meuNome">Seu nome ou empresa</label><input id="meuNome" type="text" autocomplete="off"></div><div class="campo"><label for="meuDoc">Seu CPF ou CNPJ</label><input id="meuDoc" type="text" autocomplete="off"></div><div class="campo"><label for="meuContato">Telefone ou e-mail</label><input id="meuContato" type="text" autocomplete="off"></div><div class="campo"><label for="meuEndereco">Endereço (opcional)</label><input id="meuEndereco" type="text" autocomplete="off"></div>
+<div class="vitrine-logo" id="logo-vitrine"><svg class="cadeado" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><p><strong>Seu logo · em estudo para o Pro.</strong> A folha sai com o rodapé "Feito com Hora Precisa". <a href="/hora-precisa/pro/">Conhecer o Pro</a></p></div>
+<div id="pro" hidden><div class="campo"><label for="logo">Seu logo</label><input id="logo" type="file" accept="image/png,image/jpeg"></div></div>
+</details>
+<details class="premissas bloco" id="b-cliente" open><summary>Cliente <small>quem recebe</small></summary>
+<div class="campo"><label for="cliNome">Nome do cliente</label><input id="cliNome" type="text" autocomplete="off"></div><div class="campo"><label for="cliDoc">CPF ou CNPJ do cliente</label><input id="cliDoc" type="text" autocomplete="off"></div><div class="campo"><label for="cliContato">Contato do cliente</label><input id="cliContato" type="text" autocomplete="off"></div>
+</details>
+<details class="premissas bloco" id="b-itens" open><summary>Itens <small>serviços e valores</small></summary>
+<ul id="itens" class="itens"></ul>
+<button type="button" class="botao leve" id="mais">Adicionar item</button>
+<div class="campo"><label for="desconto">Desconto (R$)</label><input id="desconto" name="desconto" type="text" inputmode="decimal" data-dinheiro value="0,00"></div>
+</details>
+<details class="premissas bloco" id="b-cond" open><summary>Condições <small>pagamento e notas</small></summary>
+<div data-so="orcamento"><div class="campo"><label for="validade">Validade da proposta</label><input id="validade" type="text" autocomplete="off" aria-describedby="validade-d"><small id="validade-d">Ex.: 15 dias.</small></div></div>
+<div data-so="recibo" hidden><div class="campo"><label for="referente">Referente a</label><input id="referente" type="text" autocomplete="off" aria-describedby="referente-d"><small id="referente-d">Ex.: criação do site da loja.</small></div><div class="campo"><label for="cidade">Cidade</label><input id="cidade" type="text" autocomplete="off"></div></div>
+<div class="campo"><label for="pagamento">Condições ou forma de pagamento</label><textarea id="pagamento" rows="3"></textarea></div><div class="campo"><label for="obs">Observações</label><textarea id="obs" rows="3"></textarea></div>
+</details>
+<div class="acoes"><button type="button" class="botao" id="imprimir">Imprimir ou salvar em PDF</button><button type="button" class="botao leve" id="limpar">Limpar rascunho</button></div>
+<p class="nota" id="salvo" role="status"></p>
+<div class="faixa-pro" id="faixa-pro" role="region" aria-label="Pro, em breve" hidden>
+<p><strong>Do orçamento ao dinheiro</strong> · Pro, em breve</p>
+<ul><li><a href="/hora-precisa/pro/?plano=mensal" data-evento="preco_mensal">Pro mensal: R$ 14,90 por mês</a></li><li><a href="/hora-precisa/pro/?plano=kit" data-evento="preco_kit">Kit Pro: R$ 39, uma vez</a></li></ul>
+</div>
+</form>
+<section class="previa" id="previa" tabindex="0" aria-label="Pré-visualização da folha"><a class="voltar" href="#form">Voltar ao formulário</a><div id="folha" class="folha"></div></section>
+</div>
+<div class="barra-fixa" id="barra-folha"><span><small id="barra-rotulo">Total do orçamento</small><strong id="barra-total">R$ 0,00</strong></span><a class="botao lima" href="#previa">Ver folha</a></div>
+
+<article class="texto"><h2>Como salvar em PDF</h2>
+<p>Clique em "Imprimir ou salvar em PDF" e, na janela de impressão, escolha o destino "Salvar como PDF" e o papel A4. Desative a opção de cabeçalhos e rodapés do navegador para a folha sair limpa.</p>
+<h2>Orçamento ou recibo?</h2>
+<p>O orçamento apresenta preço, validade e condições antes do serviço. O recibo declara que o valor foi recebido, com o total escrito por extenso e espaço para assinatura. Um recibo não substitui a nota fiscal quando ela é obrigatória.</p>
+<h2>Antes de enviar</h2><p>Não sabe quanto cobrar? Use a <a href="/hora-precisa/preco-da-hora-freelancer/">calculadora de preço da hora</a>. Se você é MEI, acompanhe também o <a href="/hora-precisa/mei-das-e-limite/">limite de faturamento</a>.</p><h2>Perguntas frequentes</h2><details><summary>Meus dados são enviados para algum servidor?</summary><p>Não. A folha é montada no seu navegador e o rascunho fica guardado nele (localStorage). Em computador compartilhado, use "Limpar rascunho" ao terminar.</p></details><details><summary>Preciso criar conta?</summary><p>Não. O gerador é grátis e sem cadastro; a folha leva uma linha discreta "Feito com Hora Precisa".</p></details><details><summary>Recibo vale como nota fiscal?</summary><p>Não. Confirme com seu contador ou com a prefeitura quando a nota fiscal é obrigatória.</p></details><details><summary>Posso continuar depois?</summary><p>Sim, o último rascunho volta quando você abre a página no mesmo navegador.</p></details></article>
+
+<section class="fontes" aria-labelledby="fontes"><h2 id="fontes">Fontes e premissas</h2><ul><li>Recibo (quitação): <a href="https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm">Código Civil, arts. 319 e 320 (Planalto)</a>: a quitação indica valor, dívida, nome de quem pagou, tempo, lugar e assinatura de quem recebeu.</li></ul><p>Atualizado em 25/11/2026. Estimativa para fins de planejamento; não substitui contador.</p></section>
+<script type="module" src="/hora-precisa/assets/app-orcamento.js"></script>
+<script type="module" src="/hora-precisa/assets/menu.js"></script>
+
+</div></main>
+<footer class="rodape"><div class="wrap"><a class="marca" href="/hora-precisa/"><img src="/hora-precisa/assets/logo.svg" alt="" width="32" height="32"><span>hora<b>precisa</b></span></a><p>Contas claras para quem trabalha por conta própria. Os resultados são estimativas e não substituem o trabalho de um contador.</p>
+<ul><li><a href="/hora-precisa/sobre/">Sobre</a></li><li><a href="/hora-precisa/privacidade/">Privacidade</a></li><li><a href="/hora-precisa/sitemap.xml">Mapa do site</a></li></ul></div></footer>
+</body></html>

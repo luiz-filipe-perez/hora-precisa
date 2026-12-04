@@ -1,0 +1,163 @@
+:root {
+  --color-paper: #ffffff;
+  --color-concrete: #ecece8;
+  --color-gray-line: #b5b6b4;
+  --color-gray-text: #55585f;
+  --color-steel: #8b9099;
+  --color-ink: #0a0a0a;
+  --color-graphite: #18191c;
+  --color-graphite-2: #242529;
+  --color-gray-line-dark: #62646a;
+  --color-gray-text-dark: #bdc0c7;
+  --color-ultraviolet: #7b61ff;
+  --color-cyan: #00e1ff;
+  --color-lime: #c5ff29;
+  --color-signal: #ff4d1f;
+  --color-paper-rgb: 255 255 255;
+  --color-concrete-rgb: 236 236 232;
+  --color-gray-line-rgb: 181 182 180;
+  --color-gray-text-rgb: 85 88 95;
+  --color-steel-rgb: 139 144 153;
+  --color-ink-rgb: 10 10 10;
+  --color-graphite-rgb: 24 25 28;
+  --color-graphite-2-rgb: 36 37 41;
+  --color-gray-line-dark-rgb: 98 100 106;
+  --color-gray-text-dark-rgb: 189 192 199;
+  --color-ultraviolet-rgb: 123 97 255;
+  --color-cyan-rgb: 0 225 255;
+  --color-lime-rgb: 197 255 41;
+  --color-signal-rgb: 255 77 31;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  --font-display: Archivo, "Arial Narrow", sans-serif;
+  --font-body: Geist, Arial, sans-serif;
+  --font-mono: Mono, monospace; /* "Mono" é a Geist Mono do @font-face */
+  --weight-regular: 500;
+  --weight-bold: 800;
+  --tracking-none: 0;
+  --tracking-wide: 0.08em;
+  --text-micro: max(11px, 0.6875rem); /* 11 · mono, caixa alta, legenda e kbd */
+  --text-label: 0.75rem; /* 12 · mono, caixa alta, etiqueta e rótulo */
+  --text-small: 0.875rem; /* 14 · metadado, ferramenta */
+  --text-body: 1rem; /* 16 · texto corrido, campo */
+  --text-lead: 1.125rem; /* 18 · abertura de seção */
+  --leading-mono: 1.3;
+  --leading-body: 1.5;
+  --leading-lead: 1.35;
+  --display-s: clamp(24px, 1rem + 1.6vw, 32px); /* título de cartão e painel */
+  --display-m: clamp(32px, 1rem + 3vw, 56px); /* título de página interna e de case */
+  --display-l: clamp(48px, 1rem + 6vw, 104px); /* título de seção da home */
+  --display-xl: clamp(64px, 1rem + 10vw, 160px); /* abertura, 404, numeral gigante */
+  --leading-display: 0.9;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+  --bp-xs: 360px;
+  --bp-sm: 600px;
+  --bp-md: 900px;
+  --bp-lg: 1280px;
+
+  --color-text: var(--color-ink);
+  --color-text-muted: var(--color-gray-text);
+  --color-bg: var(--color-paper);
+  --color-surface: var(--color-concrete);
+  --color-surface-stage: var(--color-graphite);
+  --color-line: var(--color-gray-line);
+  --color-accent: var(--color-ultraviolet);
+  --focus-color-ink: var(--color-ultraviolet);
+  --focus-color-glass: var(--color-paper);
+  --focus-color: var(--focus-color-ink);
+  --focus-width: 3px;
+  --focus-offset: 3px;
+  --hover-lift: -2px;
+  --hover-scale: 1.08; /* palavra que cresce no hover dos links do cabeçalho (CM, 06/11) */
+  --hover-line: 2px;
+  --press-sink: 2px;
+  --press-scale: 0.96; /* compressão do clique: palavra do cabeçalho, botão plano, forma do cursor (CO, 07/11) */
+  --disabled-opacity: 0.55;
+  --target-min: 44px;
+  --margin-side: clamp(20px, 5vw, 80px);
+
+  --border-hairline: 1px; /* divisão e campos */
+  --border-base: 2px; /* contorno do chapado */
+  --border-focus: 3px; /* anel de foco (= --focus-width) */
+  --chamfer-sm: 8px; /* chapado: botão, etiqueta */
+  --chamfer-md: 16px; /* chapado: cartão, campo */
+  --chamfer-lg: 24px; /* chapado: painel, capa, lâmina */
+  --shadow-sm: 4px; /* botão, etiqueta, campo, ícone */
+  --shadow-lg: 8px; /* cartão, painel, lâmina */
+  --shadow-hover: 2px;
+  --echo-offset: 0.06em; /* eco do título-cartaz */
+
+  --duration-instant: 120ms; /* hover, pressionado, foco */
+  --duration-fast: 240ms; /* abrir e fechar componente; acender; saída curta */
+  --duration-base: 480ms; /* revelar bloco, título, cartão */
+  --duration-scene: 960ms; /* troca de página, cortina, claro e escuro */
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1); /* entradas e respostas */
+  --ease-in-out: cubic-bezier(0.7, 0, 0.2, 1); /* cortinas, transições, máscaras */
+  --ease-spring: linear(0, 0.065, 0.222, 0.424, 0.632, 0.818, 0.967, 1.072, 1.135, 1.162, 1.16, 1.14, 1.109, 1.074, 1.042, 1.015, 0.994, 0.981, 0.975, 0.973, 0.975, 0.98, 0.985, 0.991, 1);
+  --stagger: 40ms; /* escada entre irmãos, até 8 itens */
+
+  --material-frosted-sm: blur(4px) saturate(1.2);
+  --material-frosted-md: blur(8px) saturate(1.4);
+  --material-frosted-lg: blur(14px) saturate(1.5);
+  --material-blasted-sm: blur(12px) saturate(1.3);
+  --material-blasted-md: blur(18px) saturate(1.6);
+  --material-blasted-lg: blur(24px) saturate(1.8);
+  --material-liquid-sm: saturate(1.3);
+  --material-liquid-md: blur(0.5px) saturate(1.3);
+  --material-liquid-lg: blur(1px) saturate(1.3);
+  --material-ribbed-md: blur(3px) saturate(1.4);
+  --material-smoked-sm: blur(2px) saturate(1.6); /* fumê do ponteiro (06/11): vai com brightness() de arte por cima */
+  --material-tinted-md: blur(12px) saturate(1.9);
+  --material-tinted-lg: blur(18px) saturate(1.9);
+  --material-frosted-tint-sm: rgb(var(--color-paper-rgb) / 0.08);
+  --material-frosted-tint-md: rgb(var(--color-paper-rgb) / 0.14);
+  --material-frosted-tint-lg: rgb(var(--color-paper-rgb) / 0.2);
+  --material-frosted-tint-dark-sm: rgb(var(--color-graphite-rgb) / 0.4);
+  --material-frosted-tint-dark-md: rgb(var(--color-graphite-rgb) / 0.6);
+  --material-frosted-tint-dark-lg: rgb(var(--color-graphite-rgb) / 0.75);
+  --glass-rim: inset 1px 2px 2px -1px rgb(var(--color-paper-rgb) / 0.6);
+  --glass-specular: rgb(var(--color-paper-rgb) / 0.55);
+}
+
+@supports not (transition-timing-function: linear(0, 1)) {
+  :root { --ease-spring: var(--ease-out); }
+}
+
+[data-accent="ultraviolet"] { --color-accent: var(--color-ultraviolet); }
+[data-accent="cyan"] { --color-accent: var(--color-cyan); }
+[data-accent="lime"] { --color-accent: var(--color-lime); }
+[data-accent="signal"] { --color-accent: var(--color-signal); }
+
+[data-stage] {
+  --color-text: var(--color-paper);
+  --color-text-muted: var(--color-gray-text-dark);
+  --color-bg: var(--color-ink);
+  --color-surface: var(--color-graphite);
+  --color-surface-stage: var(--color-graphite-2);
+  --color-line: var(--color-gray-line-dark);
+  color-scheme: dark;
+}
+
+@media (prefers-contrast: more) {
+  *,
+  ::before,
+  ::after {
+    --color-text-muted: var(--color-text) !important;
+    --color-line: var(--color-text) !important;
+  }
+  :root {
+    --focus-width: 4px;
+  }
+}

@@ -1,0 +1,24 @@
+# Hora Precisa
+
+> Contas claras para quem trabalha por conta própria. Calculadoras e orientações gratuitas para MEI, freelancers e trabalhadores CLT.
+
+## Páginas
+
+- [Hora Precisa: calculadoras grátis para MEI, freelancer e CLT](https://luiz-filipe-perez.github.io/hora-precisa/): Calculadoras grátis e atualizadas para 2026: salário líquido, férias, 13º, preço da hora de freelancer, MEI e CLT x PJ, com a conta passo a passo.
+- [Calculadora de preço da hora de freelancer](https://luiz-filipe-perez.github.io/hora-precisa/preco-da-hora-freelancer/): Calcule quanto cobrar por hora, por dia e por projeto como freelancer, com impostos do MEI, Simples Nacional (fator R) ou pessoa física, férias, 13º e horas não faturáveis.
+- [Calculadora de salário líquido 2026](https://luiz-filipe-perez.github.io/hora-precisa/salario-liquido/): Calcule o salário líquido 2026 com INSS por faixa, imposto de renda com a isenção até R$ 5.000 (Lei 15.270/2025), dependentes, pensão e descontos.
+- [Calculadora de férias 2026](https://luiz-filipe-perez.github.io/hora-precisa/calculadora-de-ferias/): Calcule o valor das férias em 2026 com 1/3 constitucional, venda de 10 dias (abono pecuniário), adiantamento do 13º, INSS e imposto de renda separados.
+- [Calculadora de 13º salário 2026](https://luiz-filipe-perez.github.io/hora-precisa/decimo-terceiro/): Calcule o 13º salário 2026 proporcional: valor da 1ª e da 2ª parcela, INSS, imposto de renda na fonte e líquido.
+- [13º salário proporcional 2026](https://luiz-filipe-perez.github.io/hora-precisa/13-salario-proporcional/): Calcule o 13º proporcional de 2026 de quem entrou ou saiu no meio do ano: meses que contam, faltas, 1ª e 2ª parcela com datas, INSS e imposto.
+- [MEI: DAS 2026 e limite de faturamento](https://luiz-filipe-perez.github.io/hora-precisa/mei-das-e-limite/): Veja o valor do DAS do MEI em 2026 por atividade, o limite de R$ 81 mil, quanto falta no ano e o que acontece se passar de 20%.
+- [CLT ou PJ: qual rende mais](https://luiz-filipe-perez.github.io/hora-precisa/clt-ou-pj/): Compare quanto rende por ano ser CLT ou PJ (MEI ou Simples Nacional), com 13º, férias, FGTS, benefícios e o imposto de renda de 2026.
+- [Quanto cobrar por um site](https://luiz-filipe-perez.github.io/hora-precisa/quanto-cobrar-por-site/): Calculadora de preço de site: horas do projeto vezes o preço da sua hora, com faixas de horas por tipo de site, fontes e orçamento já preenchido.
+- [Quanto cobrar por uma logo](https://luiz-filipe-perez.github.io/hora-precisa/quanto-cobrar-por-logo/): Calcule o preço de uma logo pelas suas horas e pelo preço da sua hora, compare com faixas publicadas por outros sites e gere o orçamento.
+- [Quanto cobrar por post e social media](https://luiz-filipe-perez.github.io/hora-precisa/quanto-cobrar-social-media/): Monte o preço do pacote mensal de social media: posts, horas por post e horas de gestão vezes o preço da sua hora, com orçamento já preenchido.
+- [Quanto cobrar por edição de vídeo](https://luiz-filipe-perez.github.io/hora-precisa/quanto-cobrar-edicao-de-video/): Calcule o preço da edição de reels, vídeo de YouTube ou pacote mensal pelas suas horas e pelo preço da sua hora, com orçamento já preenchido.
+- [Modelo de orçamento de prestação de serviço](https://luiz-filipe-perez.github.io/hora-precisa/modelo-de-orcamento/): O que um orçamento de serviço precisa ter, um exemplo preenchido e o gerador já aberto com ele: troque os dados e salve em PDF, grátis.
+- [Recibo MEI](https://luiz-filipe-perez.github.io/hora-precisa/recibo-mei/): Recibo do MEI não substitui a nota fiscal. Veja quando a nota é obrigatória, o que o recibo precisa ter e faça o seu em PDF, grátis.
+- [Gerador de orçamento e recibo](https://luiz-filipe-perez.github.io/hora-precisa/gerador-de-orcamento-e-recibo/): Monte orçamento e recibo com valor por extenso, em folha A4, e salve em PDF pelo navegador. Grátis, sem cadastro e sem enviar seus dados.
+- [Hora Precisa Pro: do orçamento ao dinheiro (em breve)](https://luiz-filipe-perez.github.io/hora-precisa/pro/): Em breve: Pro mensal por R$ 14,90 ou Kit Pro por R$ 39, pagamento único. As calculadoras e o gerador continuam grátis.
+- [Sobre o Hora Precisa](https://luiz-filipe-perez.github.io/hora-precisa/sobre/): O que é o Hora Precisa, como as calculadoras funcionam e o que elas não fazem.
+- [Privacidade | Hora Precisa](https://luiz-filipe-perez.github.io/hora-precisa/privacidade/): Política de privacidade simples: os valores digitados nas calculadoras não saem do seu navegador.

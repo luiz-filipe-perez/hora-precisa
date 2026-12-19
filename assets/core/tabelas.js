@@ -73,3 +73,12 @@ export const FATOR_R = 0.28;
 export const INSS_PROLABORE = 0.11;
 export const INSS_AUTONOMO = 0.2;
 export const FGTS = 0.08;
+
+export const DIVISORES = { 44: 220, 42: 210, 40: 200 };
+export const JORNADAS = [
+  { horas: 44, desde: null, ate: '15/12/2026' },
+  { horas: 42, desde: '16/12/2026', ate: '15/12/2027' },
+  { horas: 40, desde: '16/12/2027', ate: null },
+];
+export const JORNADA_ATUAL = 42;
+export const ADICIONAL_MINIMO = 50;

@@ -311,8 +311,7 @@ details.premissas .campo label small,.campo.check label small{font-weight:400}
 #nao-sei .acoes{margin-bottom:var(--e2)}
 .modelo{background:var(--cartao);border:2px solid var(--linha);border-radius:var(--r-cartao);padding:var(--e4) var(--e5);overflow-wrap:anywhere}
 
-@media(min-width:48rem){.grade.quatro{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:68rem){.grade.quatro{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:48rem){.grade.cinco{grid-template-columns:repeat(6,1fr)}.grade.cinco .item{grid-column:span 2}.grade.cinco .item:nth-child(n+4){grid-column:span 3}}
 .meses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 var(--e2)}
 section.modelo{margin:var(--e5) 0}
 section.modelo h2{margin-top:0}

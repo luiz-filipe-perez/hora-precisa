@@ -1,7 +1,8 @@
 
 export const ANO = 2026;
 
-export const SALARIO_MINIMO = 1621.0;
+export const SALARIO_MINIMO_2026 = 1621.0;
+export const SALARIO_MINIMO_2027 = 1743.0;
 
 export const INSS_FAIXAS = [
   { ate: 1621.0, aliq: 0.075 },
@@ -25,6 +26,11 @@ export const IR_REDUCAO = { isento_ate: 5000.0, fim: 7350.0, a: 978.62, b: 0.133
 
 export const VIRADA_2027 = false;
 
+export const SALARIO_MINIMO = VIRADA_2027 ? SALARIO_MINIMO_2027 : SALARIO_MINIMO_2026;
+export const DECRETO_SALARIO_MINIMO = VIRADA_2027
+  ? { ano: 2027, numero: 'Decreto 13.219/2026', url: 'https://www.in.gov.br/web/dou/-/decreto-n-13.219-de-23-de-dezembro-de-2026-752400372', fonte: 'Imprensa Nacional' }
+  : { ano: 2026, numero: 'Decreto 12.797/2025', url: 'https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12797.htm', fonte: 'Planalto' };
+
 export const VALIDADE = {
   salarioMinimo: 2026,
   inss: 2026,
@@ -41,11 +47,11 @@ export const MEI_2026 = {
   limiteMensal: 6750.0, // 81.000 / 12, proporcional no ano de abertura
   limitesFuturos: { 2027: 110000.0, 2028: 140000.0 }, // LC 238/2026 (art. 3º condiciona à lei orçamentária)
   tolerancia: 0.2, // até 20% acima: paga DAS complementar; acima de 20%: desenquadramento retroativo
-  inss: SALARIO_MINIMO * 0.05,
+  inss: SALARIO_MINIMO_2026 * 0.05,
   icms: 1.0,
   iss: 5.0,
 };
-export const MEI_2027 = { ...MEI_2026, limiteAnual: 110000.0, limiteMensal: 9166.67, cbsIbs: 0.994 + 0.006 };
+export const MEI_2027 = { ...MEI_2026, inss: SALARIO_MINIMO_2027 * 0.05, limiteAnual: 110000.0, limiteMensal: 9166.67, cbsIbs: 0.994 + 0.006 };
 export const MEI = VIRADA_2027 ? MEI_2027 : MEI_2026;
 
 export const SIMPLES_ANEXO_III_2026 = [

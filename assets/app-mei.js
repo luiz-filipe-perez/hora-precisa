@@ -1,5 +1,5 @@
 import { dasMei, situacaoMei } from './core/impostos.js';
-import { MEI } from './core/tabelas.js';
+import { MEI, SALARIO_MINIMO } from './core/tabelas.js';
 import { montarLink } from './core/link-orcamento.js';
 import { brl, num, val, $, linhas, ligar, formatarAoSair } from './ui.js';
 import { principal, cartoes, barraFixa } from './resultado.js';
@@ -29,7 +29,7 @@ ligar($('form'), () => {
     + msg
     + (s.faixa === 'dentro' ? '' : `<p class="nota">O teto sobe para ${brl(MEI.limitesFuturos[2027])} em 2027 (LC 238/2026). Para quem passou do limite em 2026, a regra de transição ainda não foi conferida por nós: confirme com um contador.</p>`);
   $('conta-corpo').innerHTML = linhas([
-    ['INSS (5% do salário mínimo de R$ 1.621,00)', brl(MEI.inss)],
+    [`INSS (5% do salário mínimo de ${brl(SALARIO_MINIMO)})`, brl(MEI.inss)],
     ['ICMS (comércio/indústria)', val('atividade') === 'servico' ? '—' : brl(MEI.icms)],
     ['ISS (serviços)', val('atividade') === 'comercio' ? '—' : brl(MEI.iss)],
     ['DAS mensal', brl(das), 'total'],
